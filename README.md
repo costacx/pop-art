@@ -2,6 +2,10 @@
 
 **A pop art animation skill for AI agents.** Comics printed big: thick black ink that swells and thins, dot screens, flat colours, speech balloons, explosions and fat lettering, with the colours slightly out of register. All in code: no image generator and no footage.
 
+<p align="center"><a href="https://skillshubmcp.com/en/skill/videos/"><img src="https://raw.githubusercontent.com/costacx/claymation/main/media/skillshub-videos-en.jpg" width="800" alt="SkillsHub MCP: Claude skills for making videos. Styles, skills and tools to create, animate and edit"></a></p>
+
+<p align="center"><b>Looking for many more styles?</b> Visit <a href="https://skillshubmcp.com/en/skill/videos/">SkillsHub MCP</a>: visual styles, skills and tools to create, animate and edit videos with Claude, each one with its own page.</p>
+
 <p align="center"><img src="media/demo.webp" width="300" alt="A red telephone rings, a robot in a polka-dot suit answers and winks, the page breaks into four coloured panels, and everything ends with a POW"></p>
 
 <p align="center"><a href="media/demo.mp4">Watch the full video with sound</a></p>
@@ -114,3 +118,9 @@ They install the same way: `npx skills add costacx/<name>`.
 Made by Ricardo Xalma, [CostaCX](https://costacx.com).
 
 MIT licensed. See [NOTICE](NOTICE.md) for the font and the CostaCX brand.
+
+## ¿Hablas español?
+
+<p align="center"><a href="https://skillshubmcp.com/skill/videos/"><img src="https://raw.githubusercontent.com/costacx/claymation/main/media/skillshub-videos-es.jpg" width="800" alt="SkillsHub MCP: skills de Claude para hacer vídeos. Estilos, skills y herramientas para crear, animar y editar"></a></p>
+
+<p align="center"><b>¿Buscas muchos más estilos?</b> Entra en <a href="https://skillshubmcp.com/skill/videos/">SkillsHub MCP</a>: estilos visuales, skills y herramientas para crear, animar y editar vídeos con Claude, cada uno con su ficha.</p>
